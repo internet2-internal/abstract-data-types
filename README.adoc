@@ -34,7 +34,9 @@ handful of axioms.
 
 *Extensible* ADTs should be extensible. A small change in a
 requirement should lead to only a small change in the specification.
-Declarative. Declarative specifications describe what, not how. ADTs
+Declarative. 
+
+*Declarative* specifications describe what, not how. ADTs
 should be described in terms of what things are, and relationship
 mappings between inputs and outputs, not the steps to create data
 structures or the specific steps each operation must carry out.
