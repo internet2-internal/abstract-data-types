@@ -58,5 +58,5 @@ Axioms. Algebraic definitions of the axiom invariants used to prove
 that an implementation has satisfied the requirements of the
 specification.
 
-### references and links
+## references and links
 
