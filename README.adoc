@@ -1,7 +1,5 @@
 # abstract-data-types
 
-From 
-
 ### Specifications for ADTs
 
 (from _Composing Software_ by Eric Elliott)
